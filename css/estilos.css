@@ -1,0 +1,609 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff9ef;
+    color:#444;
+    overflow-x:hidden;
+}
+
+.oculto{
+    display:none;
+}
+
+/* ===========================
+   LOADER
+=========================== */
+
+.loader{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffe07d,#fff4cf);
+    z-index:9999;
+}
+
+.loader-content{
+    text-align:center;
+}
+
+.girasol{
+    font-size:90px;
+    animation:girar 12s linear infinite;
+}
+
+.loader h1{
+    font-family:'Great Vibes',cursive;
+    font-size:80px;
+    color:#b77700;
+    margin-top:20px;
+}
+
+.loader p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+#entrar{
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:#d18b00;
+    color:#fff;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#entrar:hover{
+    transform:scale(1.08);
+    background:#b77700;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+               url("../img/foto1.jpeg") center/cover;
+}
+
+.hero-texto{
+    color:white;
+    padding:40px;
+}
+
+.hero-texto h1{
+    font-family:'Great Vibes',cursive;
+    font-size:110px;
+    margin-bottom:20px;
+}
+
+.hero-texto h2{
+    font-size:34px;
+    margin-bottom:25px;
+}
+
+.hero-texto p{
+    max-width:800px;
+    margin:auto;
+    font-size:22px;
+    line-height:1.8;
+}
+/* ===========================
+   INTRO
+=========================== */
+
+.intro{
+    max-width:1000px;
+    margin:auto;
+    padding:100px 25px;
+    text-align:center;
+}
+
+.intro h2{
+    font-size:45px;
+    color:#b77700;
+    margin-bottom:20px;
+}
+
+.intro p{
+    font-size:20px;
+    line-height:2;
+}
+
+/* ===========================
+   GALERÍA
+=========================== */
+
+.galeria{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px 80px;
+}
+
+.visor-recuerdo{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.progreso{
+    margin-bottom:25px;
+}
+
+.barra{
+    width:100%;
+    height:12px;
+    background:#eee;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+#barraProgreso{
+    width:0%;
+    height:100%;
+    background:#f4b400;
+    transition:.5s;
+}
+
+#contador{
+    display:block;
+    margin-top:10px;
+    text-align:right;
+    font-weight:bold;
+}
+
+.polaroid img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.polaroid h3{
+    margin-top:20px;
+    color:#b77700;
+    font-size:30px;
+}
+
+.polaroid p{
+    margin-top:15px;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.controles{
+    margin-top:30px;
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+}
+
+.controles button{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#d18b00;
+    color:#fff;
+    font-size:18px;
+    transition:.3s;
+}
+
+.controles button:hover{
+    transform:translateY(-3px);
+    background:#b77700;
+}
+/* ===========================
+   CARTA
+=========================== */
+
+.carta{
+    padding:100px 20px;
+    text-align:center;
+    background:#fffdf5;
+}
+
+.sobre{
+    font-size:100px;
+    animation:flotar 3s ease-in-out infinite;
+}
+
+.carta h2{
+    font-size:45px;
+    color:#b77700;
+    margin:20px 0 40px;
+}
+
+#textoCarta{
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 20px 45px rgba(0,0,0,.10);
+    line-height:2;
+    font-size:20px;
+    white-space:pre-wrap;
+    text-align:left;
+}
+
+/* ===========================
+   FINAL
+=========================== */
+
+.final{
+    padding:120px 20px;
+    text-align:center;
+    background:linear-gradient(#fff8dc,#ffe28a);
+}
+
+.final h2{
+    font-size:55px;
+    color:#a56b00;
+    margin-bottom:25px;
+}
+
+.final p{
+    max-width:850px;
+    margin:auto;
+    line-height:2;
+    font-size:22px;
+}
+
+.final h3{
+    margin-top:40px;
+    color:#8b5c00;
+}
+
+.flores{
+    margin-top:40px;
+    font-size:48px;
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+
+@keyframes girar{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+@keyframes flotar{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.hero-texto h1{
+    font-size:70px;
+}
+
+.hero-texto h2{
+    font-size:26px;
+}
+
+.hero-texto p{
+    font-size:18px;
+}
+
+.loader h1{
+    font-size:55px;
+}
+
+.polaroid img{
+    height:280px;
+}
+
+.final h2{
+    font-size:38px;
+}
+
+#textoCarta{
+    padding:25px;
+    font-size:17px;
+}
+
+.controles{
+    flex-direction:column;
+}
+
+}
+/* ===========================
+   EFECTOS DEL ÁLBUM
+=========================== */
+
+#imagenRecuerdo{
+    transition:
+        opacity .45s ease,
+        transform .45s ease;
+}
+
+#imagenRecuerdo:hover{
+
+    transform:scale(1.03);
+
+}
+
+.polaroid{
+
+    animation:subir .8s ease;
+
+}
+
+@keyframes subir{
+
+    from{
+
+        opacity:0;
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.controles button{
+
+    transition:.35s;
+
+}
+
+.controles button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
+/* ===========================
+   CORAZONES FLOTANDO
+=========================== */
+
+.corazon{
+    position:fixed;
+    font-size:24px;
+    pointer-events:none;
+    z-index:999;
+    animation:caerCorazon 6s linear forwards;
+}
+
+@keyframes caerCorazon{
+
+    0%{
+        transform:translateY(-50px) rotate(0deg);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+
+}
+/* ===========================
+   BOTÓN MÚSICA
+=========================== */
+
+#btnMusica{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    padding:15px 22px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#d18b00;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+#btnMusica:hover{
+
+    transform:scale(1.06);
+
+    background:#b77700;
+
+}
+/* ===========================
+   GIRASOLES Y PARTICULAS
+=========================== */
+
+.girasol-flotante{
+
+    position:fixed;
+
+    top:-50px;
+
+    font-size:35px;
+
+    z-index:900;
+
+    pointer-events:none;
+
+    animation:caerGirasol 8s linear forwards;
+
+}
+
+
+.particula{
+
+    position:fixed;
+
+    width:8px;
+
+    height:8px;
+
+    background:#ffd700;
+
+    border-radius:50%;
+
+    z-index:900;
+
+    pointer-events:none;
+
+    animation:brillar 5s linear forwards;
+
+}
+
+
+@keyframes caerGirasol{
+
+    0%{
+
+        transform:
+        translateY(-50px)
+        rotate(0deg);
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+        translateY(110vh)
+        rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+@keyframes brillar{
+
+    0%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+        translateY(-100px)
+        scale(0);
+
+        opacity:0;
+
+    }
+
+}
+#regalo{
+    padding:18px 40px;
+    border:none;
+    border-radius:50px;
+    background:#e5a500;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+#regalo:hover{
+    background:#c78d00;
+}
+
+.mensaje-secreto{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    text-align:center;
+    padding:40px;
+    z-index:99999;
+}
+
+.mensaje-secreto h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.mensaje-secreto p{
+    max-width:700px;
+    font-size:22px;
+    line-height:1.8;
+}
+#cerrarSecreto{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:#d18b00;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#cerrarSecreto:hover{
+    background:#b77700;
+    transform:scale(1.05);
+}
